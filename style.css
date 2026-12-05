@@ -29,6 +29,12 @@ h2 {
 a {
 	color: #2f6f86;
 }
+.yt {
+	padding: 10px 14px;
+	border-left: 4px solid #ff0033;
+	background: #fff;
+	font-size: 0.9em;
+}
 .links {
 	margin-top: 2em;
 	padding-top: 1em;
